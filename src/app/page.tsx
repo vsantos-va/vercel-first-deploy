@@ -19,6 +19,7 @@ export default function Home() {
     <dd>{secretStatus}</dd>
     </dl>
     <Suspense fallback={<p>Loading...</p>}>
+    <footer>Deployed from GitHub by Vercel</footer>
     <RequestTime />
     </Suspense>
     </main>
